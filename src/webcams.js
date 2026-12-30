@@ -57,8 +57,12 @@ const buffer_width = 50; // meters
 const default_timeout = 0; //ms
 
 
+const option_xml_parser = {
+  ignoreNameSpace: true
+};
+
 const preprocess_cctv_records = xhr => {
-  cctv_JSON = parser.parse(xhr.response);
+  cctv_JSON = parser.parse(xhr.response, option_xml_parser);
 };
 
 
@@ -130,9 +134,9 @@ const find_cctvs_in_segment = route => {
   );
 
   cctv_JSON
-    .d2LogicalModel
-    .payloadPublication
-    .genericPublicationExtension
+    .messageContainer
+    .payload
+    ._genericPublicationExtension
     .cctvSiteTablePublication
     .cctvCameraList
     .cctvCameraMetadataRecord.map(cctv_record => {
