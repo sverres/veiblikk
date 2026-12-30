@@ -58,11 +58,13 @@ const default_timeout = 0; //ms
 
 
 const option_xml_parser = {
-  ignoreNameSpace: true
+  removeNSPrefix: true
 };
 
 const preprocess_cctv_records = xhr => {
-  cctv_JSON = parser.parse(xhr.response, option_xml_parser);
+  const Parser = XMLParser.default || XMLParser;
+  const xml_parser = new Parser(option_xml_parser);
+  cctv_JSON = xml_parser.parse(xhr.response);
 };
 
 

@@ -5,7 +5,7 @@
   <meta charset="utf-8" />
   <title>Veiblikk</title>
   <meta name="viewport" content="initial-scale=1,maximum-scale=1,user-scalable=no" />
-  <link href="https://api.mapbox.com/mapbox-gl-js/v3.0.1/mapbox-gl.css" rel="stylesheet">
+  <link href="https://api.mapbox.com/mapbox-gl-js/v3.37.1/mapbox-gl.css" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css?family=Open+Sans" rel="stylesheet">
   <link href="veiblikk.css" rel="stylesheet">
   <link href="responsive.css" rel="stylesheet">
@@ -60,14 +60,14 @@
     <p>For mer informasjon om Veiblikk, se
       <a href="https://github.com/sverres/veiblikk">github.com/sverres/veiblikk</a>
     </p>
-    <p>Gjeldende versjon: 18.12.2023</p>
+    <p>Gjeldende versjon: 30.12.2026</p>
   </aside>
   <section id="map"></section>
   <section id="travel_data" class="no_data">&nbsp;</section>
   <section id="webcams"></section>
-  <script src="https://api.mapbox.com/mapbox-gl-js/v3.0.1/mapbox-gl.js"></script>
+  <script src="https://api.mapbox.com/mapbox-gl-js/v3.37.1/mapbox-gl.js"></script>
+  <script src="config.js"></script>
   <script>
-    mapboxgl.accessToken = 'pk.eyJ1Ijoic3ZlcnJlc3QiLCJhIjoiY2l1Y2VqcmRzMDAxMTJ0cGl6c3ZteGozMyJ9.ieY0kEubUisIWVVwjZiuBg';
     var map = new mapboxgl.Map({
       container: 'map',
       style: 'mapbox://styles/mapbox/navigation-preview-day-v4',
@@ -78,9 +78,9 @@
   </script>
   <script src="wmts.js"></script>
   <script src="https://cdn.jsdelivr.net/gh/leaverou/bliss@1.0.6/bliss.shy.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/fast-xml-parser/3.16.0/parser.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/Turf.js/6.5.0/turf.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/proj4js/2.9.2/proj4.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/fast-xml-parser/5.12.2/fxparser.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Turf.js/7.5.1/turf.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/proj4js/2.23.1/proj4.js"></script>
   <script src="https://epsg.io/25832.js"></script>
   <script src="https://epsg.io/25833.js"></script>
   <script src="https://epsg.io/4324.js"></script>
