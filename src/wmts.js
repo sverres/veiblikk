@@ -11,21 +11,21 @@ map.on('load', () => {
   const minZoomThreshold = 15;
 
   map.addLayer({
-    'id': 'topo2',
+    'id': 'topo',
     'type': 'raster',
     'minzoom': minZoomThreshold,
     'source': {
       'type': 'raster',
       'tiles': [
-        'https://opencache.statkart.no/gatekeeper/gk/gk.open_wmts?'
+        'https://cache.kartverket.no/v1/service?'
         + 'Service=WMTS&'
         + 'Version=1.0.0&'
         + 'Request=GetTile&'
         + 'Format=image/png&'
         + 'Style=default&'
-        + 'Layer=topo4graatone&'
-        + 'TileMatrixSet=EPSG:3857&'
-        + 'TileMatrix=EPSG:3857:{z}&'
+        + 'Layer=topo&'
+        + 'TileMatrixSet=webmercator&'
+        + 'TileMatrix={z}&'
         + 'TileCol={x}&'
         + 'TileRow={y}'
       ],
